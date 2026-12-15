@@ -1,0 +1,26 @@
+name: mirror-ghcr
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Login to GHCR
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Mirror v0.1.9 and latest
+        run: |
+          docker pull ghcr.io/vincentzyu233/fuck-isp-bulk-dl:v0.1.9
+          docker tag ghcr.io/vincentzyu233/fuck-isp-bulk-dl:v0.1.9 ghcr.io/vincentzyuapps/fuck-isp-bulk-dl:v0.1.9
+          docker tag ghcr.io/vincentzyu233/fuck-isp-bulk-dl:v0.1.9 ghcr.io/vincentzyuapps/fuck-isp-bulk-dl:latest
+          docker push ghcr.io/vincentzyuapps/fuck-isp-bulk-dl:v0.1.9
+          docker push ghcr.io/vincentzyuapps/fuck-isp-bulk-dl:latest
