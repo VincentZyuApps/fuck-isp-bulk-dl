@@ -13,7 +13,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/VincentZyu233/fuck-isp-bulk-dl/internal/fibd"
+	"github.com/VincentZyuApps/fuck-isp-bulk-dl/internal/fibd"
 )
 
 func main() {

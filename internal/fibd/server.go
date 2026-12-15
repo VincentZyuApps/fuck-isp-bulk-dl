@@ -11,7 +11,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/VincentZyu233/fuck-isp-bulk-dl/internal/webui"
+	"github.com/VincentZyuApps/fuck-isp-bulk-dl/internal/webui"
 )
 
 var levelConsole = map[string]func(tag, msg string){

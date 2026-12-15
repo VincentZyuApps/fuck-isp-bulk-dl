@@ -17,7 +17,7 @@
 [![SSE](https://img.shields.io/badge/SSE-%E5%AE%9E%E6%97%B6%E6%97%A5%E5%BF%97-4B32C3?logo=serverless&logoColor=white)](#http-%E6%8E%A5%E5%8F%A3)
 [![YAML](https://img.shields.io/badge/YAML-yaml.v3-CB171E?logo=yaml&logoColor=white)](https://pkg.go.dev/gopkg.in/yaml.v3)
 [![Vanilla JS](https://img.shields.io/badge/WebUI-vanilla%20JS%20%2B%20CSS-F7DF1E?logo=javascript&logoColor=black)](internal/webui/assets)
-[![Docker](https://img.shields.io/badge/Docker-GHCR-2496ED?logo=docker&logoColor=white)](https://ghcr.io/vincentzyu233/fuck-isp-bulk-dl)
+[![Docker](https://img.shields.io/badge/Docker-GHCR-2496ED?logo=docker&logoColor=white)](https://ghcr.io/vincentzyuapps/fuck-isp-bulk-dl)
 [![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-CI-2088FF?logo=githubactions&logoColor=white)](.github/workflows/release.yml)
 
 | 类别 | 技术 | 用途 |
@@ -114,8 +114,8 @@ python scripts/build.py --out build
 GitHub Actions 在推送 `v*` tag 时会复用该脚本发布二进制，并构建镜像推到 GHCR：
 
 ```
-ghcr.io/vincentzyu233/fuck-isp-bulk-dl:v0.1.9
-ghcr.io/vincentzyu233/fuck-isp-bulk-dl:latest
+ghcr.io/vincentzyuapps/fuck-isp-bulk-dl:v0.1.9
+ghcr.io/vincentzyuapps/fuck-isp-bulk-dl:latest
 ```
 
 ## ⚙️ 配置说明
@@ -167,7 +167,7 @@ docker run -d --name fibd --restart unless-stopped \
   -e TZ=Asia/Shanghai \
   -v /path/to/config:/app/config:ro \
   -v fibd-data:/app/data \
-  ghcr.io/vincentzyu233/fuck-isp-bulk-dl:v0.1.9
+  ghcr.io/vincentzyuapps/fuck-isp-bulk-dl:v0.1.9
 ```
 
 - 容器内配置请把 `web.host` 改成 `0.0.0.0`、`auto_open_browser` 改成 `false`。
